@@ -7,8 +7,8 @@
       "bundle_path": "release/bundles/v1.yaml",
       "model": "logix-mini",
       "commit_message": "v1 baseline production",
-      "created_at": "2026-12-12T16:16:31+00:00",
-      "langfuse_version": null
+      "created_at": "2026-12-12T08:02:12+00:00",
+      "langfuse_version": 1
     },
     {
       "version": 2,
@@ -16,8 +16,17 @@
       "bundle_path": "release/bundles/v2.yaml",
       "model": "logix-mini",
       "commit_message": "Làm rõ P1/P2/P3 và điều kiện chuyển cấp.",
-      "created_at": "2026-12-12T16:19:14+00:00",
-      "langfuse_version": null
+      "created_at": "2026-12-12T08:02:54+00:00",
+      "langfuse_version": 2
+    },
+    {
+      "version": 3,
+      "digest": "sha256:eddfa676dc3378e2",
+      "bundle_path": "release/bundles/v3-hotfix.yaml",
+      "model": "logix-mini",
+      "commit_message": "Tăng độ sáng tạo cho phần summary gửi khách",
+      "created_at": "2026-12-12T08:03:04+00:00",
+      "langfuse_version": 3
     }
   ],
   "labels": {
@@ -28,15 +37,29 @@
       "label": "production",
       "from": null,
       "to": 1,
-      "at": "2026-12-12T16:16:31+00:00",
+      "at": "2026-12-12T08:02:13+00:00",
       "reason": "bootstrap"
     },
     {
       "label": "production",
       "from": 1,
       "to": 2,
-      "at": "2026-12-12T16:19:14+00:00",
+      "at": "2026-12-12T08:02:59+00:00",
       "reason": "rel-febe21a961: gate PASS"
+    },
+    {
+      "label": "production",
+      "from": 2,
+      "to": 3,
+      "at": "2026-12-12T08:03:09+00:00",
+      "reason": "rel-5faf9e1acc: Dien tap override khan cap trong lab Day26 (INC-26)"
+    },
+    {
+      "label": "production",
+      "from": 3,
+      "to": 2,
+      "at": "2026-12-12T08:03:13+00:00",
+      "reason": "rollback: Khoi phuc chat luong production sau dien tap (INC-26)"
     }
   ]
 }

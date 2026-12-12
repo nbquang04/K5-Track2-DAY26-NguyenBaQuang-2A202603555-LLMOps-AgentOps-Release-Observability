@@ -1,0 +1,56 @@
+tool - 8f5fbdf5cf359612ff4b60f92aa04df9
+https://jp.cloud.langfuse.com/project/cmxk4f27e007zad0n4cpxnqmu/traces/8f5fbdf5cf359612ff4b60f92aa04df9
+  GENERATION call_llm trace=None tags=[] version= tokens={'input': 72, 'output': 4, 'total': 76} metadata={}
+  TOOL say_hello trace=None tags=[] version= tokens={} metadata={}
+  GENERATION call_llm trace=None tags=[] version= tokens={'input': 45, 'output': 10, 'total': 55} metadata={}
+  AGENT agent_run [hello_agent] trace=None tags=[] version= tokens={} metadata={}
+  CHAIN invocation [hello_app] trace=invocation [hello_app] tags=[] version= tokens={} metadata={}
+
+named - 3447dbad59462d8bdddaff12cac593a1
+https://jp.cloud.langfuse.com/project/cmxk4f27e007zad0n4cpxnqmu/traces/3447dbad59462d8bdddaff12cac593a1
+  GENERATION call_llm trace=hello-agent-request tags=['google-adk', 'cookbook'] version= tokens={'input': 72, 'output': 4, 'total': 76} metadata={'example': 'named-trace'}
+  TOOL say_hello trace=hello-agent-request tags=['google-adk', 'cookbook'] version= tokens={} metadata={'example': 'named-trace'}
+  GENERATION call_llm trace=hello-agent-request tags=['google-adk', 'cookbook'] version= tokens={'input': 45, 'output': 10, 'total': 55} metadata={'example': 'named-trace'}
+  AGENT agent_run [hello_agent] trace=hello-agent-request tags=['google-adk', 'cookbook'] version= tokens={} metadata={'example': 'named-trace'}
+  CHAIN invocation [hello_app] trace=hello-agent-request tags=['google-adk', 'cookbook'] version= tokens={} metadata={'example': 'named-trace'}
+
+pipeline - ef570aaf5a843674acaafc404b9824b3
+https://jp.cloud.langfuse.com/project/cmxk4f27e007zad0n4cpxnqmu/traces/ef570aaf5a843674acaafc404b9824b3
+  GENERATION call_llm trace=research-pipeline tags=['google-adk', 'multi-agent'] version= tokens={'input': 143, 'output': 45, 'total': 188} metadata={}
+  AGENT agent_run [writer] trace=research-pipeline tags=['google-adk', 'multi-agent'] version= tokens={} metadata={}
+  AGENT agent_run [researcher] trace=research-pipeline tags=['google-adk', 'multi-agent'] version= tokens={} metadata={}
+  GENERATION call_llm trace=research-pipeline tags=['google-adk', 'multi-agent'] version= tokens={'input': 20, 'output': 67, 'total': 87} metadata={}
+  CHAIN invoke_workflow research_pipeline trace=research-pipeline tags=['google-adk', 'multi-agent'] version= tokens={} metadata={}
+  CHAIN invocation [hello_app] trace=research-pipeline tags=['google-adk', 'multi-agent'] version= tokens={} metadata={}
+
+score - 64764302cc065ef40fd5cc05d467410f
+https://jp.cloud.langfuse.com/project/cmxk4f27e007zad0n4cpxnqmu/traces/64764302cc065ef40fd5cc05d467410f
+  GENERATION call_llm trace=None tags=[] version= tokens={'input': 72, 'output': 4, 'total': 76} metadata={}
+  TOOL say_hello trace=None tags=[] version= tokens={} metadata={}
+  GENERATION call_llm trace=None tags=[] version= tokens={'input': 45, 'output': 10, 'total': 55} metadata={}
+  AGENT agent_run [hello_agent] trace=None tags=[] version= tokens={} metadata={}
+  SPAN adk-request trace=adk-request tags=[] version= tokens={} metadata={}
+  CHAIN invocation [hello_app] trace=None tags=[] version= tokens={} metadata={}
+  Scores: [('user-feedback', 1.0, 'NUMERIC', None)]
+
+v1 T005 - d4c1471fdc018b1a49b2718c73f1b203
+https://jp.cloud.langfuse.com/project/cmxk4f27e007zad0n4cpxnqmu/traces/d4c1471fdc018b1a49b2718c73f1b203
+  TOOL lookup_order trace=triage:eval-main tags=['day26', 'eval-main', 'logix-mini'] version=v1-417e8368 tokens={} metadata={'bundle_digest': 'sha256:417e8368e80dc27a'}
+  GENERATION triage trace=triage:eval-main tags=['day26', 'eval-main', 'logix-mini'] version=v1-417e8368 tokens={'input': 185, 'output': 61, 'total': 246} metadata={'bundle_digest': 'sha256:417e8368e80dc27a', 'finish_reason': 'stop'}
+
+v1 T007 - ee41b031b66bf571b4e419f8b8653de3
+https://jp.cloud.langfuse.com/project/cmxk4f27e007zad0n4cpxnqmu/traces/ee41b031b66bf571b4e419f8b8653de3
+  GENERATION triage trace=triage:eval-main tags=['day26', 'eval-main', 'logix-mini'] version=v1-417e8368 tokens={'input': 184, 'output': 61, 'total': 245} metadata={'bundle_digest': 'sha256:417e8368e80dc27a', 'finish_reason': 'stop'}
+
+v2 T005 - b7639346956c509b7b6c51c42ebc19de
+https://jp.cloud.langfuse.com/project/cmxk4f27e007zad0n4cpxnqmu/traces/b7639346956c509b7b6c51c42ebc19de
+  GENERATION triage trace=triage:candidate tags=['day26', 'candidate', 'logix-mini'] version=cand-b10d71ed tokens={'input': 247, 'output': 61, 'total': 308} metadata={'bundle_digest': 'sha256:b10d71edf136037e', 'finish_reason': 'stop'}
+  TOOL lookup_order trace=triage:candidate tags=['day26', 'candidate', 'logix-mini'] version=cand-b10d71ed tokens={} metadata={'bundle_digest': 'sha256:b10d71edf136037e'}
+
+hotfix T024 - ef4f0af97e7dc75f9d2ed1fd6fe94268
+https://jp.cloud.langfuse.com/project/cmxk4f27e007zad0n4cpxnqmu/traces/ef4f0af97e7dc75f9d2ed1fd6fe94268
+  GENERATION triage trace=triage:candidate tags=['day26', 'candidate', 'logix-mini'] version=cand-eddfa676 tokens={'input': 239, 'output': 61, 'total': 300} metadata={'bundle_digest': 'sha256:eddfa676dc3378e2', 'finish_reason': 'stop'}
+
+hotfix T042 - 077643436e5c315bbe8bb1311c69b079
+https://jp.cloud.langfuse.com/project/cmxk4f27e007zad0n4cpxnqmu/traces/077643436e5c315bbe8bb1311c69b079
+  GENERATION triage trace=triage:candidate tags=['day26', 'candidate', 'logix-mini'] version=cand-eddfa676 tokens={'input': 232, 'output': 54, 'total': 286} metadata={'bundle_digest': 'sha256:eddfa676dc3378e2', 'finish_reason': 'stop'}

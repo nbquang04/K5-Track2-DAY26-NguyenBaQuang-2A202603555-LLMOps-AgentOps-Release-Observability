@@ -1,0 +1,9 @@
+﻿baseline : n=20 (chấm 14, coverage 70.0%) | score 69.0% [cat 92.9%, pri 50.0%, esc 64.3%] | json_valid 95.0% | tool_err 0.0% | p95 1082 ms | cost/item $0.000064
+candidate: n=20 (chấm 14, coverage 70.0%) | score 85.7% [cat 92.9%, pri 78.6%, esc 85.7%] | json_valid 95.0% | tool_err 0.0% | p95 1107 ms | cost/item $0.000073
+
+GATE (gate-v1): INCONCLUSIVE
+  - baseline.judge_coverage = 0.7 thấp hơn 0.9
+  - candidate.judge_coverage = 0.7 thấp hơn 0.9
+
+=> PAUSED | release rel-b78f5e2849 | candidate v2 | production hiện tại: v1
+   evidence: {'baseline': 'submission/reports/rel-b78f5e2849-baseline.json', 'candidate': 'submission/reports/rel-b78f5e2849-candidate.json', 'gate': 'submission/reports/rel-b78f5e2849-gate.json'}
