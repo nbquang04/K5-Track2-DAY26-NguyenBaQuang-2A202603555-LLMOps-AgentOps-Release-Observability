@@ -75,8 +75,16 @@ Số liệu dưới đây lấy từ lần chạy có trace cho MSSV 2A202603555
 
 ## 9. Tự đánh giá
 
-- Điểm tự chấm theo `RUBRIC.md` (C1–C6, bonus):
-- Điều bạn học được nhiều nhất:
+- Điểm tự chấm tạm tính theo `RUBRIC.md`: **90/100**, bonus **8/10**. Điểm chính thức còn phụ thuộc test ẩn, việc chấp nhận bằng chứng CI chạy thủ công và xác nhận nộp bài trên LMS.
+  - **C1 — 10/10.** Có đủ bốn ảnh trace, gồm span tool, metadata, hai agent trong pipeline và score `user-feedback = 1`.
+  - **C2 — 14/15.** Có digest, report v1, ảnh lọc theo version và hai trace minh họa lỗi `priority`. Điểm test ẩn chưa xác nhận.
+  - **C3 — 23/25.** Có log INCONCLUSIVE khi chỉ có 10 mẫu và log FAIL khi tăng temperature. Điểm test ẩn chưa xác nhận.
+  - **C4 — 17/20.** V2 tăng độ chính xác `priority` từ 50% lên 80%, có audit PAUSED và PROMOTED, cùng ảnh so sánh T005. Check xanh lấy từ run GitHub Actions kích hoạt thủ công trên commit của PR.
+  - **C5 — 18/20.** Hotfix bị chặn do JSON hợp lệ còn 85% và score giảm 33,33 điểm phần trăm. Có hai trace lỗi, audit override với INC-26 và rollback về v2. Check đỏ cũng lấy từ run kích hoạt thủ công.
+  - **C6 — 8/10.** Báo cáo, report và ảnh bằng chứng đã có trên `main`. Việc nộp link qua LMS chưa được xác nhận.
+  - **B1 — 4/5.** Hai test canary pass, kiểm tra session đang mở giữ cohort khi tăng tỷ lệ và khi abort. Điểm test ẩn chưa xác nhận.
+  - **B2 — 4/5.** Đã đo PSI 0,6081 và chạy eval trên dữ liệu cao điểm. Có thể dùng PSI trên 0,2 làm tín hiệu xem xét drift, rồi đối chiếu thêm cỡ mẫu và các kỳ liên tiếp trước khi nâng cảnh báo. Điểm test ẩn chưa xác nhận.
+- Điều em học được nhiều nhất là cách nối một quyết định phát hành với bằng chứng cụ thể. Lần v2 chỉ chấm được 70% ticket thì gate tạm dừng dù score quan sát được cao hơn v1. Lần hotfix có đủ dữ liệu, gate chặn dựa trên hai chỉ số và trace T024, T042 giúp xác định lỗi JSON sau khi tăng temperature. Khi cần khôi phục, nhãn `production` quay về đúng digest của v2 đã đăng ký.
 
 ## 10. Tài liệu tham khảo
 
